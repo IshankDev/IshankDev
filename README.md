@@ -9,12 +9,12 @@ I don’t start with frameworks. I start with the business problem, the constrai
 **What I work on**
 - Software architecture & system design for multi-tenant, high-stakes platforms
 - AI engineering: LLM integrations, MCP servers, agents, RAG pipelines, AI developer tools
-- Enterprise platforms & digital transformation (including complex workflow systems)
+- Enterprise platforms & digital transformation — including Unqork workflow systems, RBAC/audit patterns, and system integrations
 - Cloud-native backends, APIs, and production reliability
 - Technical leadership: mentoring, design reviews, raising engineering standards
 
 **Stack I architect with**  
-TypeScript / Node.js · Next.js · AWS · MongoDB / PostgreSQL / Redis · microservices & modular monoliths · Flutter when the product needs a strong multi-platform client — never as the identity of the architect.
+TypeScript / Node.js · Next.js · AWS · Unqork · MongoDB / PostgreSQL / Redis · microservices & modular monoliths · Flutter when the product needs a strong multi-platform client — never as the identity of the architect.
 
 ---
 
