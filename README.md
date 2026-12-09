@@ -20,7 +20,7 @@ TypeScript / Node.js · Next.js · AWS · Unqork · MongoDB / PostgreSQL / Redis
 
 **Links**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ishankdev.github.io-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://ishankdev.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ishankdev.in-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://ishankdev.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ishc-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishc/)
 [![Medium](https://img.shields.io/badge/Medium-@ishank.iandroid-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@ishank.iandroid)
 [![X](https://img.shields.io/badge/X-@IshankDev-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/IshankDev)
