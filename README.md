@@ -1,6 +1,6 @@
 ### Software Architect · AI Engineer · Technical Leader
 
-**Ishank Choudhary** ([IshankDev](https://ishankdev.github.io/)) — designing enterprise platforms, distributed systems, and AI-powered software.
+**Ishank Choudhary** ([IshankDev](https://ishankdev.in/)) — designing enterprise platforms, distributed systems, and AI-powered software.
 
 I don’t start with frameworks. I start with the business problem, the constraints, and the failure modes — then design an architecture that can ship this quarter and survive the next 10×.
 
